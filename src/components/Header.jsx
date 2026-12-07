@@ -13,7 +13,7 @@ function Header() {
                     <p className="header__text">Організатором Всеукраїнського конкурсу ISEF Ukraine є Національний центр “Мала академія наук України”</p>
                     <p className="header__status">
                         <Arrow className="header__status-icon" />
-                        Реєстрацію проєктів до участі в I етапі ISEF Ukraine 2027 завершено
+                        Оголошено учасників I етапу ISEF Ukraine 2027
                     </p>
                     {/* <a href="https://form.jotform.com/262572619941364" className="header__button">Зареєструватися на вебінари ISEF Ukraine</a> */}
                     <div className="header__deco"></div>

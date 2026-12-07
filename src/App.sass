@@ -283,6 +283,21 @@ body.is-scrolled .nav
                 .active
                     color: $blue
                     background-color: $light-20
+                // Кнопка переходу до хабу проєктів
+                a.nav__hub
+                    display: inline-flex
+                    align-items: center
+                    gap: 6px
+                    margin-left: 6px
+                    padding: 12px 18px 12px 20px
+                    color: $white
+                    background-color: $blue
+                    &:hover
+                        color: $black
+                        background-color: $yellow
+                    &:focus-visible
+                        outline: 3px solid $yellow
+                        outline-offset: 2px
 
     .logo
         width: 170px
@@ -296,6 +311,15 @@ body.is-scrolled .nav
             background-repeat: no-repeat
             background-size: contain
             background-position: left center
+
+// Стрілка в кнопці хабу
+.nav__hub-icon
+    width: 18px
+    height: 18px
+    flex: 0 0 auto
+    transition: transform 0.2s ease
+.nav__hub:hover .nav__hub-icon
+    transform: translate(2px, -2px)
 
 // ---------- Hero ----------
 .header
@@ -1408,6 +1432,17 @@ body.is-scrolled .nav
                     .active
                         background-color: $blue
                         color: $white
+                    // Жовта, щоб не плутати з активним пунктом меню (синім)
+                    a.nav__hub
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        margin-top: 4px
+                        color: $black
+                        background-color: $yellow
+                        &:hover
+                            color: $white
+                            background-color: $blue
 
 
     .header .header__panel

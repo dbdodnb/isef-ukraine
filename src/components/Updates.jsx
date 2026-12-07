@@ -39,6 +39,15 @@ function Updates() {
                         justifyContent: "space-evenly",
                         alignItems: "center"
                     }}>
+                        <p className="heading">Оголошено учасників I етапу ISEF Ukraine 2027!</p>
+                        <p className="text">Учасники отримали електронні листи щодо статусу їх участі. З переліком проєктів на I етапі конкурсу ви можете ознайомитись в <a className="text" target="_blank" rel="noopener noreferrer" href="https://hub.isef-ukraine.com">Хабі проєктів ISEF Ukraine</a>!</p>
+                    </SwiperSlide>
+                    <SwiperSlide style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "space-evenly",
+                        alignItems: "center"
+                    }}>
                         <p className="heading">Реєстрацію проєктів до участі в I етапі ISEF Ukraine 2027 завершено!</p>
                         <p className="text">Відбувається перевірка зареєстрованих проєктів на відповідність вимогам конкурсу. Учасники отримають лист про електронною поштою про статус участі їх проєкту.</p>
                     </SwiperSlide>

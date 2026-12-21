@@ -42,6 +42,7 @@ const materials = [
             { title: "Правила ISEF Ukraine 2027", type: "PDF", href: "https://files.isef-ukraine.com/docs/rules.pdf" },
             { title: "Категорії та критерії оцінювання ISEF Ukraine 2027", type: "PDF", href: "https://files.isef-ukraine.com/docs/categories.pdf" },
             { title: "Графік ISEF Ukraine 2027", type: "PDF", href: "https://files.isef-ukraine.com/docs/schedule.pdf" },
+            { title: "Про список учасників та журі I етапу ISEF Ukraine 2027", type: "PDF", href: "https://files.isef-ukraine.com/docs/participants1step.pdf" },
         ],
     },
     {
